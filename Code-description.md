@@ -23,8 +23,8 @@
 
 # Code description
 
-## states
-    The code has 4 states: Active, waiting, triggered and passive
+## Object states
+    The Object has 4 states: Active, waiting, triggered and passive
 
 ### Passive
      No player has entered or is currently in the area, code is dormant. Is also entered upon player exit.
@@ -38,12 +38,38 @@
 ### Active
      Shows story, hint or required help acording to settings properties on behaviour. timer is deactivated. returns to waiting when done.
 
-## Settings propperties
+## Object propperties
 ### Properties accessable in editor
      sittuation: a name from the data file, pointing to the relevant sittuation for the trigger.
      storyLine: boolean - should storyline be triggered? (default true).
      triggerOnce: boolean: should storyline be triggered only once for the sittuation. (default true).
      contextualHints: boolean. sholud contextual hints be triggered (default true).
+
+### Private properties
+    helpState: Enum with the states described
+    currentState: from helpState.
+    storyLineTriggered: boolena - is storyline triggered. uset to track for repeating storyline. (default false).
+
+## Functions
+### EnterPassiveState
+     kills timer, and any actors or other functions running, and sets currentState to passive
+
+### TriggerEnter
+     Activates timer and sets currentState  to waiting
+
+### TriggerLeave
+
+### EnterWaitingState
+
+### EnterActiveState
+
+### ResetWait
+
+
+## editor functions
+
+
+    
     
  
 
