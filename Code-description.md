@@ -44,6 +44,7 @@
      storyLine: boolean - should storyline be triggered? (default true).
      triggerOnce: boolean: should storyline be triggered only once for the sittuation. (default true).
      contextualHints: boolean. sholud contextual hints be triggered (default true).
+     WaitPeriod: in milliseconds default 2000
 
 ### Private properties
     helpState: Enum with the states described
